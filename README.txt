@@ -1,23 +1,19 @@
-KELVAN TEXT STUDIO v2.0 — GITHUB PAGES & OFFLINE PRINT SUITE
-=============================================================
+KELVAN TEXT STUDIO v3.0 — GITHUB PAGES + SHREE-LIPI / AMS CALLIGRAPHY ENGINE
+=============================================================================
 
-1. HOSTING ON GITHUB PAGES (RECOMMENDED — ALL 55+ FONTS WORK INSTANTLY!)
-   - Upload all files from this ZIP (`index.html`, `sw.js`, `fonts/`) to your GitHub repository root.
-   - Enable GitHub Pages (Settings -> Pages -> Deploy from main branch).
-   - All 55 stylish Hindi, Marathi & Kelvan fonts load automatically on first visit and are
-     automatically cached by `sw.js` so the entire studio works 100% offline afterward!
+1. GITHUB PAGES HOSTING (ALL 55+ HINDI FONTS WORK IMMEDIATELY)
+   - Upload `index.html`, `sw.js`, and `fonts/` to your GitHub repository root.
+   - Enable GitHub Pages. All 55 Hindi & Kelvan fonts load immediately in their true
+     distinct styles and cache automatically via `sw.js` for offline use.
 
-2. RUNNING LOCALLY WITHOUT INTERNET (DOUBLE-CLICK `index.html`)
-   - 4 Noto Devanagari fonts are pre-bundled in `fonts/` for immediate offline use.
-   - To also save all 53 additional `.ttf` fonts locally (and install them for CorelDraw):
-     Double-click `download-fonts.bat` on Windows once (uses PowerShell + official Google Fonts API).
-   - You can also click "+ Load Local .TTF / .OTF" inside the font dropdown to add any custom font
-     (AMS Calligraphy, Shree-Lipi, Shivaji, Kruti Dev, etc.) — saved offline in your browser!
+2. USING YOUR OWN CALLIGRAPHIC .TTF FONTS (AMS CALLIGRAPHY / SHREE-LIPI / KRUTI DEV)
+   - Click the Font Dropdown -> "+ Load .TTF/.OTF" and pick any Indian calligraphic `.ttf` font.
+   - Indian calligraphy fonts (AMS Calligraphy, Shree-Lipi / Shree-Dev, Kruti Dev) use legacy
+     ASCII glyph maps instead of Unicode. Kelvan Studio v3 automatically detects legacy fonts
+     and converts your Hindi/Marathi text using the built-in Shree-Lipi / AMS / Kruti Dev engine!
+   - You can also manually switch the Font Encoding bar (`Unicode`, `AMS / Kruti Dev`,
+     `Shree-Lipi`, `Raw ASCII`) right under the font selector at any time.
 
-3. PRINT-READY EXPORTS
-   - One Word Per Page Mode: Tick "One Word Per Page" to place each word on its own page scaled
-     cut-to-cut to the maximum width & height of your exact page dimension (in / cm / mm).
-   - Print-Ready PDF (CMYK): True `/DeviceCMYK` multi-page PDF 1.4 with exact physical page size
-     and optional 3mm bleed & CMYK registration crop marks.
-   - SVG Vector (CorelDraw): Layered SVG 1.1 with exact physical units (in / cm / mm) and round joins.
-   - PNG (Lossless) & JPEG (up to 600 DPI): Exact cut-to-cut pixel dimensions with embedded DPI metadata.
+3. DOWNLOADING LOCAL .TTF FILES FOR CORELDRAW (WINDOWS)
+   - Double-click `download-fonts.bat` (runs `download-fonts.ps1` cleanly with TLS 1.2).
+   - Select the downloaded `.ttf` files in `fonts\` -> Right-click -> Install for CorelDraw.
